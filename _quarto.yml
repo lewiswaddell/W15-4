@@ -12,6 +12,8 @@ project:
 website:
   title: "Leeann Lewis-Waddell"
   description: "Digital marketing portfolio of Leeann Lewis-Waddell: content strategy, social media, and marketing analytics."
+  site-url: "https://leeannlewiswaddellportfolio.netlify.app"
+  google-analytics: "G-8Y7R4C03W8"
   open-graph: true
   page-navigation: true
   back-to-top-navigation: true
