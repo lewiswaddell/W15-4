@@ -1,0 +1,44 @@
+---
+title: "What Drives Instagram Reel Performance for a Comedy Podcast"
+description: "Analysis of 26 Reels from FM.Comedy Plug: reach vs. original content. Revealjs presentation in progress."
+image: ../images/projects/fm-reels.png
+categories: [Social Analytics, Revealjs, R]
+order: 1
+---
+
+::: {.status}
+**Status:** Data collected. Analysis and Revealjs presentation in progress.
+:::
+
+## The Business Problem
+
+FM.Comedy Plug's original content (guest clips and show promos) earned roughly 1,000 to 11,100 views per Reel. Two repurposed archival stand-up clips earned about 767K and 1M views. With limited production time, the podcast team needs to know which content to invest in and how to turn high-reach clips into attention for its own episodes.
+
+**Audience:** The podcast's host and production team.
+
+## The Data
+
+- **Source:** @fm.comedyplug, an Instagram account I own (100 posts from December 2021 to December 2022, 19K followers).
+- **Sample:** 26 Reels posted from August 24 to December 30, 2022, collected from each Reel's post screen and in-app insights.
+- **Variables:** Post date, day of week, episode, content type, cover style, collaborator tag, views, likes, comments, sends, and saves.
+
+[Download the dataset (CSV)](../data/fmcomedyplug_reels.csv){.btn-earth-outline}
+
+![First look: median views by content type (log scale). Archival stand-up clips are the clear outliers.](../images/projects/fm-reels.png){width="85%" fig-alt="Bar chart of median views by content type"}
+
+## Research Questions
+
+1. How do views and engagement differ across content types?
+2. Among original episode clips, does cover style (title card vs. photo) relate to views?
+3. Does posting day relate to views?
+4. Do collaborator tags relate to views?
+5. Do the posts with the most reach also earn the highest engagement rate?
+
+## Methods
+
+1. **Data preparation in R:** Clean and code the data; log-transform views because a few viral posts skew the distribution.
+2. **Descriptive statistics and visualization:** Compare medians and engagement rates across groups.
+3. **Linear regression:** Model log views on content type, cover style, posting day, and collaborator tag.
+4. **Logistic regression:** Classify Reels as above or below median views.
+
+**Limitations:** Small sample (26 of 100 posts), four rounded view counts, and cumulative counts as of November 2026. Findings will be treated as patterns to test, not proof of cause.

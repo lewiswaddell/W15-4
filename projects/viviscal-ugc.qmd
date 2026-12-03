@@ -1,0 +1,29 @@
+---
+title: "Viviscal UGC Campaign"
+description: "Scripted, filmed, and edited UGC as on-camera talent: 976K views on Instagram Reels and 317K on TikTok."
+image: ../images/projects/viviscal.jpg
+categories: [Creative & Content, UGC, Short-Form Video]
+order: 1
+---
+
+![](../images/projects/viviscal.jpg){fig-alt="Viviscal UGC videos on Instagram and TikTok" width="100%"}
+
+## Overview
+
+As a user-generated content creator for Viviscal supplements, I conceptualized, scripted, and edited UGC videos and served as on-camera talent to deliver authentic, relatable messaging.
+
+## Results
+
+- **Instagram Reels:** 976K views.
+- **TikTok:** 317K views.
+- **Brand impact:** One of the brand's highest-performing organic videos to date.
+
+## What I Did
+
+- **Concept and script:** Conceptualized and scripted the videos.
+- **Platform fit:** Optimized the content for platform-specific trends and audience behavior.
+- **Production:** Filmed, performed, and edited the final videos.
+
+## Skills Demonstrated
+
+UGC production, scriptwriting, on-camera delivery, video editing, platform optimization.
