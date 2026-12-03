@@ -1,0 +1,15 @@
+---
+title: "Marketing Analytics Projects"
+subtitle: "Case studies, data visualization, performance metrics, and modeling."
+listing:
+  contents: analytics
+  type: grid
+  grid-columns: 3
+  image-height: 220px
+  categories: false
+  sort: "order"
+  fields: [image, title, description, categories]
+page-layout: full
+---
+
+These projects show how I use data to make marketing decisions, from testing newsletter design to measuring this website's own traffic.

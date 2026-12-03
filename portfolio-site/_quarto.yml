@@ -1,0 +1,64 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projects/*.qmd"
+    - "analytics/*.qmd"
+  resources:
+    - data/fmcomedyplug_reels.csv
+    - resume/*.pdf
+
+website:
+  title: "Leeann Lewis-Waddell"
+  description: "Digital marketing portfolio of Leeann Lewis-Waddell: content strategy, social media, and marketing analytics."
+  open-graph: true
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    background: "#3B2A20"
+    foreground: "#F5EDE0"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Digital Marketing Projects"
+        href: digital-marketing.qmd
+      - text: "Marketing Analytics"
+        href: marketing-analytics.qmd
+      - text: "Résumé"
+        href: resume.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/lee-waddell-887a1963
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/lewiswaddell
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:llewiswaddell@gmail.com
+        aria-label: Email
+  page-footer:
+    background: "#3B2A20"
+    foreground: "#F5EDE0"
+    left: "© 2026 Leeann Lewis-Waddell"
+    center:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/lee-waddell-887a1963
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/lewiswaddell
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:llewiswaddell@gmail.com
+        aria-label: Email
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [flatly, theme.scss]
+    toc: false
+    link-external-newwindow: true
+    # GA4 / Google Tag Manager: once you have your GTM container ID,
+    # add your snippets to includes/ and uncomment these two lines.
+    # include-in-header: includes/gtm-head.html
+    # include-before-body: includes/gtm-body.html

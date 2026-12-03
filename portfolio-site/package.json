@@ -1,0 +1,7 @@
+{
+  "name": "lewiswaddell-portfolio",
+  "private": true,
+  "devDependencies": {
+    "@quarto/netlify-plugin-quarto": "^0.0.5"
+  }
+}
