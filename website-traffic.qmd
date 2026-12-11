@@ -22,7 +22,7 @@ description: "How this portfolio site is measured with Google Analytics 4, Searc
 
 If the live dashboard doesn't load, here is a snapshot from December 10, 2026:
 
-![Looker Studio dashboard snapshot, Nov 30 to Dec 12, 2026](images/traffic/looker-dashboard.png){fig-alt="Looker Studio dashboard showing 15 active users, 22 sessions, 34 views, sessions over time, a country map, top pages, and sessions by medium"}
+![Looker Studio dashboard snapshot, Nov 30 to Dec 12, 2026](looker-dashboard.png){fig-alt="Looker Studio dashboard showing 15 active users, 22 sessions, 34 views, sessions over time, a country map, top pages, and sessions by medium"}
 
 **Snapshot highlights:** 15 active users, 22 sessions, 34 views, 4:29 of user engagement, and 0 key events. Sessions split evenly between direct traffic (11) and referrals (11).
 
@@ -39,7 +39,7 @@ The GA4 export holds three days of data so far: December 2, 8, and 9, 2026.
 | Dec 9, 2026 | 7 | 9 | 12 |
 | **Total** | | **21** | **34** |
 
-![Daily traffic query and results in BigQuery](images/traffic/bq-daily.png){fig-alt="BigQuery SQL query counting users, sessions, and page views by date, with results"}
+![Daily traffic query and results in BigQuery](bq-daily.png){fig-alt="BigQuery SQL query counting users, sessions, and page views by date, with results"}
 
 ### Top Pages
 
@@ -50,7 +50,7 @@ The GA4 export holds three days of data so far: December 2, 8, and 9, 2026.
 | Marketing Analytics Projects | 4 | 3 |
 | Résumé | 3 | 2 |
 
-![Top pages query and results in BigQuery](images/traffic/bq-pages.png){fig-alt="BigQuery SQL query counting page views and users by page title, with results"}
+![Top pages query and results in BigQuery](bq-pages.png){fig-alt="BigQuery SQL query counting page views and users by page title, with results"}
 
 ## Insights
 
