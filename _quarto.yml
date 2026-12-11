@@ -5,7 +5,9 @@ project:
     - "*.qmd"
     - "projects/*.qmd"
     - "analytics/*.qmd"
+    - "slides/*.qmd"
   resources:
+    - robots.txt
     - data/fmcomedyplug_reels.csv
     - resume/*.pdf
 
@@ -23,10 +25,14 @@ website:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Digital Marketing Projects"
+      - text: "Digital Marketing"
         href: digital-marketing.qmd
       - text: "Marketing Analytics"
         href: marketing-analytics.qmd
+      - text: "Reels Deck"
+        href: slides/reels-analysis.qmd
+      - text: "Website Traffic"
+        href: website-traffic.qmd
       - text: "Résumé"
         href: resume.qmd
     right:
@@ -60,7 +66,6 @@ format:
     theme: [flatly, theme.scss]
     toc: false
     link-external-newwindow: true
-    # GA4 / Google Tag Manager: once you have your GTM container ID,
-    # add your snippets to includes/ and uncomment these two lines.
-    # include-in-header: includes/gtm-head.html
-    # include-before-body: includes/gtm-body.html
+
+execute:
+  freeze: auto

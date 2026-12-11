@@ -1,5 +1,7 @@
 ---
 pagetitle: "Leeann Lewis-Waddell | Digital Marketing Portfolio"
+description: "Portfolio of Leeann Lewis-Waddell, a content-focused digital marketer and Cal Poly Pomona MS Digital Marketing candidate seeking Digital Marketing Manager roles."
+image: images/headshot.jpg
 page-layout: full
 ---
 
@@ -32,18 +34,35 @@ I'm Leeann Lewis-Waddell, a digital marketer with a background in media producti
 [Instagram followers built organically for FM.Comedy Plug]{.label}
 :::
 ::: {.stat}
-[6]{.num}
-[campus events promoted for CCIDM in 2026]{.label}
+[3 → 11]{.num}
+[active OptiMark members since I became president]{.label}
 :::
+:::
+
+::: {.audience}
+**Who this site is for:** Hiring managers and recruiters looking for a Digital Marketing Manager who can lead content strategy, creative production, and campaign measurement.
 :::
 
 ## About Me
 
 My path into marketing started behind the camera. I earned a BA in Communications with a concentration in Media Production from the University of Houston, followed by an AS in Marketing Management from Mt. San Antonio College. As a freelance user-generated content creator, I write briefs and scripts, film and edit content, and analyze audience viewership and feedback to improve what I make next.
 
-Today I wear two hats. As Head of Talent at MTRX Media, I source and manage creators, review content for quality and platform fit, and bring trend research into creative brainstorms. As Digital Marketing Specialist at Cal Poly Pomona's Center for Customer Insights and Digital Marketing, I plan and run integrated campaigns for the Center's events across email, web, social, and the faculty newsletter.
+Today I wear three hats. As Head of Talent at MTRX Media, I source and manage creators, review content for quality and platform fit, and bring trend research into creative brainstorms. As Digital Marketing Specialist at Cal Poly Pomona's Center for Customer Insights and Digital Marketing, I plan and run integrated campaigns for the Center's events across email, web, social, and the faculty newsletter. As President and VP of Marketing of the OptiMark Digital Marketing and Analytics Society, I lead a student team creating social content for our first client, the CPP Farm Store.
 
 My graduate work adds the analytics side: research design, A/B testing, and modeling in R and Quarto. Long term, I want to lead digital marketing teams as a Director of Digital Marketing and teach digital and social media marketing at the college level.
+
+## Education
+
+- **MS, Digital Marketing:** Cal Poly Pomona, expected 2027
+- **AS, Marketing Management:** Mt. San Antonio College, 2025 (Certificates: Social Media Marketing; Small Business Management I)
+- **BA, Communications (Media Production):** University of Houston, 2012
+
+## Achievements
+
+- **12.5M+ views** on content I've created since January 2025, across 30+ brands
+- **19,000+ Instagram followers** built for FM.Comedy Plug, with 1.4M accounts reached in a single 30-day window
+- **Active membership grown from 3 to 11** as OptiMark president, plus a first client secured
+- **6 campus events promoted** for Cal Poly Pomona's Center for Customer Insights and Digital Marketing in 2026
 
 ## What I Bring
 
