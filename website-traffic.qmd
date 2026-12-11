@@ -20,11 +20,7 @@ description: "How this portfolio site is measured with Google Analytics 4, Searc
 
 <iframe class="embed-frame" src="https://lookerstudio.google.com/embed/reporting/053e2872-b0e1-4873-9117-928ed33d368d/page/2gMFG" frameborder="0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" title="Portfolio website traffic dashboard"></iframe>
 
-If the live dashboard doesn't load, here is a snapshot from December 10, 2026:
-
-![Looker Studio dashboard snapshot, Nov 30 to Dec 12, 2026](looker-dashboard.png){fig-alt="Looker Studio dashboard showing 15 active users, 22 sessions, 34 views, sessions over time, a country map, top pages, and sessions by medium"}
-
-**Snapshot highlights:** 15 active users, 22 sessions, 34 views, 4:29 of user engagement, and 0 key events. Sessions split evenly between direct traffic (11) and referrals (11).
+**Highlights as of December 10, 2026:** 15 active users, 22 sessions, 34 views, 4:29 of user engagement, and 0 key events. Sessions split evenly between direct traffic (11) and referrals (11).
 
 ## BigQuery Results
 

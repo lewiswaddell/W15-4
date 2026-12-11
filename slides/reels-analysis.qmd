@@ -13,7 +13,7 @@ format:
     transition: slide
     progress: true
     hash: true
-    footer: "FM.Comedy Plug Reels Analysis · Leeann Lewis-Waddell"
+    footer: "[← Back to portfolio](../index.html) · FM.Comedy Plug Reels Analysis"
     code-line-numbers: false
     embed-resources: false
 execute:
@@ -235,6 +235,8 @@ MS Digital Marketing candidate, Cal Poly Pomona
 [llewiswaddell@gmail.com](mailto:llewiswaddell@gmail.com)
 :::
 ::: {.column width="40%"}
+[← Back to portfolio](../index.html){.back-btn}
+
 ::: {.small}
 Data and code: [github.com/lewiswaddell/W15-4](https://github.com/lewiswaddell/W15-4)
 :::

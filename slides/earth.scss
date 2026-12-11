@@ -34,3 +34,6 @@ $code-block-bg: $sand;
 .reveal pre code { font-size: 0.9em; line-height: 1.5; }
 .reveal .callout-earth { font-size: 0.85em; margin-top: 0.4em; }
 #title-slide .quarto-title-authors { justify-content: flex-start; }
+
+.reveal a.back-btn { display: inline-block; background: $terracotta; color: $cream; padding: 0.35em 0.9em; border-radius: 999px; font-size: 0.7em; font-weight: 600; margin-bottom: 0.8em; }
+.reveal .footer a { color: $terracotta; font-weight: 600; }

@@ -43,9 +43,10 @@ Digital marketer with more than four years of paid and organic social media cont
 ```{r}
 tribble(
   ~role, ~org, ~dates, ~where, ~why,
-  "Head of Talent", "MTRX Media", "Nov 2025 - Present", "", "Source and manage UGC creators, shortlisting 5+ options per brief by on-camera quality, brand fit, and platform tone",
-  "Head of Talent", "MTRX Media", "Nov 2025 - Present", "", "Review submissions and track delivery time, rework rate, and UGC performance (views, CTR, CPM)",
-  "Head of Talent", "MTRX Media", "Nov 2025 - Present", "", "Plan and film off-the-cuff content weekly; contribute platform-native ideas to brainstorms",
+  "Head of Talent and In-House UGC Creator", "MTRX Media", "Jul 2025 - Dec 2026", "", "Created 60+ UGC ads for 15 brands: 5.3M+ impressions, 157K clicks (2.9% CTR), 2,100+ purchases from $240K in paid media",
+  "Head of Talent and In-House UGC Creator", "MTRX Media", "Jul 2025 - Dec 2026", "", "Earned 12 winning-ad bonuses for top-performing creatives; named Person of the Week 3 times",
+  "Head of Talent and In-House UGC Creator", "MTRX Media", "Jul 2025 - Dec 2026", "", "As Head of Talent (Nov 2025 - Dec 2026), sourced and managed creators, shortlisting 5+ options per brief",
+  "Head of Talent and In-House UGC Creator", "MTRX Media", "Jul 2025 - Dec 2026", "", "Reviewed submissions and tracked delivery time, rework rate, and UGC performance (views, CTR, CPM)",
   "Digital Marketing Specialist", "CCIDM, Cal Poly Pomona", "Jan 2026 - Present", "Pomona, CA", "Promoted 6 Center events through flyers, web pages, email, and social media",
   "Digital Marketing Specialist", "CCIDM, Cal Poly Pomona", "Jan 2026 - Present", "Pomona, CA", "Manage the Center's LinkedIn page: 1,371 impressions, 36 reactions, 5 comments, 6 reposts (Jan to Nov 2026)",
   "President and VP of Marketing", "OptiMark Digital Marketing and Analytics Society", "Jul 2026 - Present", "Pomona, CA", "Increased active membership from 3 to 11",
