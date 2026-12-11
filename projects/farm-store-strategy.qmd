@@ -3,7 +3,7 @@ title: "OptiMark x CPP Farm Store Social Strategy"
 description: "A repeatable social content system to turn seasonal products and store moments into store visits."
 image: ../images/projects/farm-store.svg
 categories: [Marketing Strategy, Positioning, Content Systems]
-order: 3
+order: 4
 ---
 
 ## Overview

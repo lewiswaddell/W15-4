@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+$espresso: #3B2A20;
+$clay: #C8834F;
+$terracotta: #A9562E;
+$sage: #7A8450;
+$sand: #EFE6D8;
+$cream: #FAF6EF;
+
+$body-bg: $cream;
+$body-color: $espresso;
+$link-color: $terracotta;
+$presentation-heading-color: $espresso;
+$presentation-heading-font: "Fraunces", Georgia, serif;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+$presentation-font-size-root: 34px;
+$code-block-bg: $sand;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;600&display=swap');
+
+.reveal h2 { font-weight: 600; border-bottom: 4px solid $clay; padding-bottom: 0.2em; }
+.reveal .slide-number { color: $terracotta; }
+
+#title-slide { text-align: left; }
+#title-slide .title { font-size: 2.2em; }
+#title-slide .title, #title-slide .subtitle, #title-slide .quarto-title-author-name, #title-slide .date { color: $cream !important; }
+#title-slide .subtitle { color: $clay !important; }
+
+.big-number { font-family: "Fraunces", Georgia, serif; font-size: 2.6em; color: $terracotta; line-height: 1; }
+.kicker { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.55em; color: $sage; font-weight: 600; }
+.callout-earth { background: $sand; border-left: 8px solid $clay; padding: 0.5em 0.8em; border-radius: 6px; }
+.small { font-size: 0.65em; color: #6b5a4c; }
+
+.reveal pre code { font-size: 0.9em; line-height: 1.5; }
+.reveal .callout-earth { font-size: 0.85em; margin-top: 0.4em; }
+#title-slide .quarto-title-authors { justify-content: flex-start; }

@@ -1,0 +1,47 @@
+---
+title: "OptiMark Society Leadership"
+description: "Growing a student marketing society and leading its first client content work for the CPP Farm Store."
+image: ../images/projects/optimark.jpg
+categories: [Leadership, Social Content, Team Training]
+order: 3
+---
+
+## Overview
+
+I serve as President and VP of Marketing of the OptiMark Digital Marketing and Analytics Society at Cal Poly Pomona, a role I started in July 2026. OptiMark gives MSDM students hands-on marketing experience beyond the classroom.
+
+## What I've Done
+
+- **Grew the team:** Increased active membership from 3 to 11.
+- **Brought in industry voices:** Organized two guest speakers.
+- **Landed a client:** Secured the CPP Farm Store and began executing its social content.
+- **Trained the creators:** Trained content creators and editors using a strategy deck built from research on the client and its competitors. See the [Farm Store social strategy](farm-store-strategy.qmd).
+
+## Work Samples
+
+### Farm Store Christmas Shopping Run (Reel)
+
+<div class="video-embed">
+<iframe src="https://drive.google.com/file/d/1vb5tlfWxJyFSI9eF40St9Y1vNryP15bb/preview" allow="autoplay" title="Farm Store Christmas Shopping Run Reel"></iframe>
+</div>
+
+### Farm Store Holiday Carousel
+
+<div class="carousel-strip">
+<img src="../images/projects/farmstore-holiday-1.jpg" alt="Farm Store holiday carousel slide 1" loading="lazy">
+<img src="../images/projects/farmstore-holiday-2.jpg" alt="Farm Store holiday carousel slide 2" loading="lazy">
+<img src="../images/projects/farmstore-holiday-3.jpg" alt="Farm Store holiday carousel slide 3" loading="lazy">
+<img src="../images/projects/farmstore-holiday-4.jpg" alt="Farm Store holiday carousel slide 4" loading="lazy">
+<img src="../images/projects/farmstore-holiday-5.jpg" alt="Farm Store holiday carousel slide 5" loading="lazy">
+</div>
+
+### Club Materials
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-5}
+![General meeting flyer, September 12, 2026](../images/projects/optimark-flyer.jpg){fig-alt="OptiMark general meeting flyer for September 12, 2026"}
+:::
+::: {.g-col-12 .g-col-md-7}
+![Fall 2026 content calendar (August and September)](../images/projects/optimark-calendar.jpg){fig-alt="OptiMark Fall 2026 content calendar showing August and September"}
+:::
+:::

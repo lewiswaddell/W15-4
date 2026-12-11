@@ -1,0 +1,242 @@
+---
+title: "Reach vs. Original Content"
+subtitle: "What drives Instagram Reel performance for a comedy podcast"
+author: "Leeann Lewis-Waddell"
+date: 2026-12-10
+date-format: "MMMM D, YYYY"
+title-slide-attributes:
+  data-background-color: "#3B2A20"
+format:
+  revealjs:
+    theme: [default, earth.scss]
+    slide-number: true
+    transition: slide
+    progress: true
+    hash: true
+    footer: "FM.Comedy Plug Reels Analysis · Leeann Lewis-Waddell"
+    code-line-numbers: false
+    embed-resources: false
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r setup}
+library(tidyverse)
+library(scales)
+
+earth <- c(espresso = "#3B2A20", clay = "#C8834F", terracotta = "#A9562E",
+           sage = "#7A8450", sand = "#EFE6D8", taupe = "#B9A58C")
+
+theme_earth <- function() {
+  theme_minimal(base_size = 20) +
+    theme(plot.background = element_rect(fill = "#FAF6EF", colour = NA),
+          panel.grid.minor = element_blank(),
+          panel.grid.major.y = element_blank(),
+          text = element_text(colour = earth[["espresso"]]),
+          plot.title = element_text(face = "bold", size = 22),
+          plot.subtitle = element_text(colour = "#6b5a4c", size = 16),
+          legend.position = "none")
+}
+
+reels <- read_csv("../data/fmcomedyplug_reels.csv", show_col_types = FALSE) |>
+  filter(!is.na(views)) |>
+  mutate(eng_rate = (likes + comments + saves) / views * 100,
+         archival = content_type == "Archival stand-up clip",
+         collab   = !is.na(collaborator),
+         day_of_week = factor(day_of_week,
+           levels = c("Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday")))
+```
+
+## The Business Problem
+
+:::: {.columns}
+::: {.column width="55%"}
+- FM.Comedy Plug is a comedy podcast Instagram account I own.
+- The team has **limited production time** each week.
+- Two archival stand-up clips went viral. Original episode clips did not.
+
+::: {.callout-earth}
+**Question:** What should the team make, and how can viral reach feed the episodes?
+:::
+:::
+::: {.column width="45%"}
+[Audience]{.kicker}
+
+The podcast's **host and production team**, who decide what to film, edit, and post each week.
+:::
+::::
+
+## The Data
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Source:** @fm.comedyplug, an account I own (100 posts, 19K followers)
+- **Sample:** `r nrow(reels)` Reels with view counts, Aug 24 to Dec 30, 2022
+- **Collected:** Manually from each Reel's post screen and in-app insights
+:::
+::: {.column width="50%"}
+- **Outcomes:** views, likes, comments, saves, engagement rate
+- **Drivers:** content type, cover style, collaborator tag, day of week
+- **Engagement rate** = (likes + comments + saves) ÷ views
+:::
+::::
+
+## Workflow in R
+
+```{r}
+#| echo: true
+#| eval: false
+reels <- read_csv("fmcomedyplug_reels.csv") |>
+  filter(!is.na(views)) |>
+  mutate(eng_rate = (likes + comments + saves) / views * 100,
+         archival = content_type == "Archival stand-up clip",
+         collab   = !is.na(collaborator))
+
+# Views are heavily skewed by two viral posts, so model the log
+model <- lm(log(views) ~ archival + collab, data = reels)
+```
+
+::: {.small}
+Prepare → visualize → model → recommend. Log views keep two viral posts from swamping the rest.
+:::
+
+## Two Posts Drove the Account's Reach
+
+```{r}
+#| fig-width: 12
+#| fig-height: 5.5
+reels |>
+  group_by(content_type) |>
+  summarise(n = n(), med = median(views)) |>
+  mutate(label = paste0(content_type, " (n=", n, ")"),
+         label = fct_reorder(label, med)) |>
+  ggplot(aes(med, label, fill = med > 1e5)) +
+  geom_col(width = 0.65) +
+  geom_text(aes(label = comma(med)), hjust = -0.15, size = 6, colour = earth[["espresso"]]) +
+  scale_x_log10(labels = label_comma(), expand = expansion(mult = c(0, 0.25))) +
+  scale_fill_manual(values = c(earth[["taupe"]], earth[["terracotta"]])) +
+  labs(title = "Median views by content type", subtitle = "Log scale", x = NULL, y = NULL) +
+  theme_earth()
+```
+
+## Viral Clips Also Earned Deeper Engagement
+
+```{r}
+#| fig-width: 12
+#| fig-height: 5.5
+reels |>
+  mutate(group = if_else(archival, "Archival stand-up clips", "All other Reels")) |>
+  ggplot(aes(views, eng_rate, colour = group)) +
+  geom_point(size = 5, alpha = 0.85) +
+  scale_x_log10(labels = label_comma()) +
+  scale_colour_manual(values = c(earth[["taupe"]], earth[["terracotta"]])) +
+  labs(title = "Engagement rate vs. views",
+       subtitle = "Archival clips: about 11% engagement. Everything else: about 1.6% (medians)",
+       x = "Views (log scale)", y = "Engagement rate (%)") +
+  theme_earth() + theme(legend.position = "top", legend.title = element_blank())
+```
+
+## What the Model Says
+
+```{r}
+m <- lm(log(views) ~ archival + collab, data = reels)
+s <- summary(m)
+lift <- exp(coef(m)[["archivalTRUE"]])
+collab_lift <- exp(coef(m)[["collabTRUE"]]) - 1
+collab_p <- s$coefficients["collabTRUE", 4]
+```
+
+:::: {.columns}
+::: {.column width="50%"}
+[Archival clips]{.kicker}
+
+[`r round(lift)`x]{.big-number}
+
+more views than original content, holding collaborator tags constant (p < 0.001)
+:::
+::: {.column width="50%"}
+[Collaborator tags]{.kicker}
+
+[+`r percent(collab_lift, accuracy = 1)`]{.big-number}
+
+not statistically significant (p = `r round(collab_p, 2)`), so tagging guests alone did not reliably lift views
+:::
+::::
+
+::: {.small}
+Linear regression on log views, n = `r nrow(reels)`, R² = `r round(s$r.squared, 2)`.
+:::
+
+## Among Original Clips: Title Cards Look Promising
+
+```{r}
+#| fig-width: 12
+#| fig-height: 5
+reels |>
+  filter(content_type == "Guest clip", cover_style %in% c("Title card", "Photo")) |>
+  ggplot(aes(cover_style, views, fill = cover_style)) +
+  geom_boxplot(width = 0.45, alpha = 0.9, outlier.shape = NA) +
+  geom_jitter(width = 0.08, size = 4, colour = earth[["espresso"]]) +
+  scale_y_continuous(labels = label_comma()) +
+  scale_fill_manual(values = c(earth[["taupe"]], earth[["clay"]])) +
+  coord_flip() +
+  labs(title = "Guest clip views by cover style",
+       subtitle = "Title-card covers: median 3,728 views vs. 2,347 for photo covers. Directional, not significant (p = 0.21)",
+       x = NULL, y = "Views") +
+  theme_earth()
+```
+
+## Posting Day: A Pattern Worth Testing
+
+```{r}
+#| fig-width: 12
+#| fig-height: 5
+reels |>
+  filter(!archival) |>
+  group_by(day_of_week) |>
+  summarise(n = n(), med = median(views)) |>
+  ggplot(aes(day_of_week, med, fill = day_of_week %in% c("Tuesday", "Wednesday"))) +
+  geom_col(width = 0.65) +
+  geom_text(aes(label = paste0("n=", n)), vjust = -0.5, size = 5.5) +
+  scale_y_continuous(labels = label_comma(), expand = expansion(mult = c(0, 0.15))) +
+  scale_fill_manual(values = c(earth[["taupe"]], earth[["sage"]])) +
+  labs(title = "Median views by posting day (original content only)",
+       subtitle = "Tuesday and Wednesday led, but most days have only 1 to 3 posts",
+       x = NULL, y = NULL) +
+  theme_earth()
+```
+
+## Recommendations
+
+1. **Use archival clips as the reach engine.** Post them regularly to pull in new viewers.
+2. **Bridge reach to the podcast.** Follow each archival clip with a guest clip and a clear "full episode" call to action.
+3. **Default to title-card covers** for guest clips, and track whether the lift holds.
+4. **Test a Tuesday and Wednesday schedule** for original content over the next 8 weeks.
+
+## Limitations and Next Steps
+
+- **Small sample:** 25 Reels with views, from one five-month window
+- **Rounded counts:** 4 view counts come from Instagram's rounded display (for example, 767K)
+- **Cumulative data:** Counts are lifetime totals at collection, not first-week performance
+- **Next step:** Run the schedule and cover tests on new posts, tracking reach, follows, and podcast listens
+
+## Thank You
+
+:::: {.columns}
+::: {.column width="60%"}
+**Leeann Lewis-Waddell**
+
+MS Digital Marketing candidate, Cal Poly Pomona
+
+[leeannlewiswaddellportfolio.netlify.app](https://leeannlewiswaddellportfolio.netlify.app)
+
+[llewiswaddell@gmail.com](mailto:llewiswaddell@gmail.com)
+:::
+::: {.column width="40%"}
+::: {.small}
+Data and code: [github.com/lewiswaddell/W15-4](https://github.com/lewiswaddell/W15-4)
+:::
+:::
+::::

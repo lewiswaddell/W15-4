@@ -3,7 +3,7 @@ title: "Generational Wealth Educators"
 description: "A 60-day content calendar that cut marketing costs by $4,200 and an Instagram campaign that lifted summer camp participation 20%."
 image: ../images/projects/generational-wealth.svg
 categories: [Campaign Execution, Content Calendar, Instagram]
-order: 4
+order: 5
 ---
 
 ## Overview

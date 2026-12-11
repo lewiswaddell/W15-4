@@ -3,7 +3,7 @@ title: "ALT BLK Podcast"
 description: "Launched Instagram and TikTok pages and grew following by 17% by replicating high-performing content."
 image: ../images/projects/alt-blk.jpg
 categories: [Market Positioning, Social Media Management, Analytics-Led Content]
-order: 5
+order: 6
 ---
 
 ![](../images/projects/alt-blk.jpg){fig-alt="ALT BLK Podcast Instagram feed and insights" width="100%"}

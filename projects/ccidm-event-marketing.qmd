@@ -3,7 +3,7 @@ title: "CCIDM Event Marketing"
 description: "Integrated campaigns for 6 Center events across flyers, web, email, newsletter, and LinkedIn."
 image: ../images/projects/ccidm.svg
 categories: [Integrated Campaigns, Email, LinkedIn]
-order: 6
+order: 7
 ---
 
 ## Overview
